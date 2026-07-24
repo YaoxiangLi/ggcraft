@@ -16,8 +16,6 @@ Official development extensions are:
 - [`ggheat`](https://github.com/YaoxiangLi/ggheat) for heatmaps.
 - [`ggpalettes`](https://github.com/YaoxiangLi/ggpalettes) for scientific colour
   palettes and scales.
-- [`ggwaterfall`](https://github.com/YaoxiangLi/ggwaterfall) for response and
-  cumulative waterfall charts.
 
 ## Installation
 

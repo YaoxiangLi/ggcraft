@@ -1,7 +1,8 @@
 # ggcraft 0.1.2
 
 - Narrowed the official development registry to `ggpower`, `ggheat`,
-  `ggpalettes`, and `ggwaterfall`.
+  and `ggpalettes`.
+- Retired `ggwaterfall` from the public ecosystem catalogue.
 - Removed retired experimental projects from the public ecosystem catalogue.
 
 # ggcraft 0.1.1

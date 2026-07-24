@@ -2,8 +2,7 @@
 .ggcraft_development <- c(
   "ggpower",
   "ggheat",
-  "ggpalettes",
-  "ggwaterfall"
+  "ggpalettes"
 )
 
 #' @importFrom ggvolcano ggvolcano
