@@ -2,6 +2,7 @@
 ^\.Rproj\.user$
 ^\.github$
 ^README\.Rmd$
+^_pkgdown\.yml$
 ^LICENSE\.md$
 ^check-final$
 ^ggcraft\.Rcheck$

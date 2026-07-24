@@ -10,7 +10,8 @@ Description: Provides a single entry point for the 'ggcraft' family of
     packages, reports function conflicts, and exposes a stage-aware registry
     for discovering stable and development packages in the ecosystem.
 License: MIT + file LICENSE
-URL: https://github.com/YaoxiangLi/ggcraft
+URL: https://yaoxiangli.github.io/ggcraft/,
+    https://github.com/YaoxiangLi/ggcraft
 BugReports: https://github.com/YaoxiangLi/ggcraft/issues
 Depends:
     R (>= 4.1.0)
