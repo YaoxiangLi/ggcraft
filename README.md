@@ -9,6 +9,21 @@ The stable core currently contains:
 - [`ggpca`](https://github.com/YaoxiangLi/ggpca) for PCA, t-SNE, and UMAP
   visualizations.
 
+Official development extensions are:
+
+- [`ggpower`](https://github.com/YaoxiangLi/ggpower) for statistical power and
+  sample-size analysis.
+- [`ggdot`](https://github.com/YaoxiangLi/ggdot) for dot and bubble plots.
+- [`ggheat`](https://github.com/YaoxiangLi/ggheat) for heatmaps.
+- [`ggpalettes`](https://github.com/YaoxiangLi/ggpalettes) for scientific colour
+  palettes and scales.
+- [`ggmanhattan`](https://github.com/YaoxiangLi/ggmanhattan) for Manhattan and
+  GWAS Q-Q plots.
+- [`ggwaterfall`](https://github.com/YaoxiangLi/ggwaterfall) for response and
+  cumulative waterfall charts.
+- [`ggscrna`](https://github.com/YaoxiangLi/ggscrna) for single-cell RNA-seq
+  visualizations.
+
 ## Installation
 
 Install the stable CRAN packages and the development version of `ggcraft`:
@@ -24,6 +39,8 @@ pak::pak("YaoxiangLi/ggcraft")
 library(ggcraft)
 
 ggcraft_packages()
+ggcraft_packages(stage = "core")
+ggcraft_packages(stage = "development")
 ggcraft_conflicts()
 ```
 
@@ -32,6 +49,6 @@ Set `options(ggcraft.quiet = TRUE)` to suppress startup output.
 
 ## Ecosystem roadmap
 
-Packages move into the stable core after they have a documented plotting API,
-tests, continuous integration, and a public release. Active projects include
-`ggpower`, `ggdot`, `ggheat`, `ggmanhattan`, `ggwaterfall`, and `ggscrna`.
+Packages move from the official development registry into the stable core after
+they have a documented plotting API, tests, continuous integration, and a CRAN
+release. Only stable-core packages are attached automatically.

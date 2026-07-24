@@ -1,4 +1,13 @@
 .ggcraft_core <- c("ggvolcano", "ggpca")
+.ggcraft_development <- c(
+  "ggpower",
+  "ggdot",
+  "ggheat",
+  "ggpalettes",
+  "ggmanhattan",
+  "ggwaterfall",
+  "ggscrna"
+)
 
 #' @importFrom ggvolcano ggvolcano
 #' @importFrom ggpca ggpca

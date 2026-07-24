@@ -4,10 +4,16 @@
 \alias{ggcraft_packages}
 \title{List all packages in ggCraft}
 \usage{
-ggcraft_packages(include_self = TRUE)
+ggcraft_packages(include_self = TRUE, stage = c("all", "core", "development"))
 }
 \arguments{
-\item{include_self}{Include ggCraft in the list?}
+\item{include_self}{Include ggcraft in the list?}
+
+\item{stage}{Which release stage to return: `"all"`, `"core"`, or
+`"development"`.}
+}
+\value{
+A character vector of package names.
 }
 \description{
 List all packages in ggCraft

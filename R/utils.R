@@ -12,12 +12,22 @@ inform_startup <- function(msg, ...) {
 
 #' List all packages in ggCraft
 #'
-#' @param include_self Include ggCraft in the list?
+#' @param include_self Include ggcraft in the list?
+#' @param stage Which release stage to return: `"all"`, `"core"`, or
+#'   `"development"`.
+#' @return A character vector of package names.
 #' @export
 #' @examples
 #' ggcraft_packages()
-ggcraft_packages <- function(include_self = TRUE) {
-  packages <- .ggcraft_core
+ggcraft_packages <- function(include_self = TRUE,
+                             stage = c("all", "core", "development")) {
+  stage <- match.arg(stage)
+  packages <- switch(
+    stage,
+    all = c(.ggcraft_core, .ggcraft_development),
+    core = .ggcraft_core,
+    development = .ggcraft_development
+  )
 
   if (include_self) {
     packages <- c(packages, "ggcraft")
