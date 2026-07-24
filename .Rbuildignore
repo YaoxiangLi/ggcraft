@@ -3,6 +3,7 @@
 ^\.github$
 ^README\.Rmd$
 ^_pkgdown\.yml$
+^cran-comments\.md$
 ^LICENSE\.md$
 ^check-final$
 ^ggcraft\.Rcheck$
