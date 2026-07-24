@@ -1,0 +1,26 @@
+Package: ggcraft
+Type: Package
+Title: Attach and Manage the 'ggcraft' Visualization Ecosystem
+Version: 0.1.0
+Authors@R:
+    person("Yaoxiang", "Li", email = "liyaoxiang@outlook.com",
+           role = c("aut", "cre"))
+Description: Provides a single entry point for the 'ggcraft' family of
+    publication-ready visualization packages. It attaches the stable core
+    packages, reports function conflicts, and exposes helpers for discovering
+    the packages that belong to the ecosystem.
+License: MIT + file LICENSE
+URL: https://github.com/YaoxiangLi/ggcraft
+BugReports: https://github.com/YaoxiangLi/ggcraft/issues
+Depends:
+    R (>= 4.1.0)
+Imports:
+    cli,
+    ggpca,
+    ggvolcano,
+    rlang
+Suggests:
+    testthat (>= 3.0.0)
+Encoding: UTF-8
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.0.0
