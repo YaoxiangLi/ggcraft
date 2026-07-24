@@ -3,3 +3,6 @@
 ^\.github$
 ^README\.Rmd$
 ^LICENSE\.md$
+^check-final$
+^ggcraft\.Rcheck$
+^ggcraft_[0-9.]+\.tar\.gz$

@@ -13,16 +13,11 @@ Official development extensions are:
 
 - [`ggpower`](https://github.com/YaoxiangLi/ggpower) for statistical power and
   sample-size analysis.
-- [`ggdot`](https://github.com/YaoxiangLi/ggdot) for dot and bubble plots.
 - [`ggheat`](https://github.com/YaoxiangLi/ggheat) for heatmaps.
 - [`ggpalettes`](https://github.com/YaoxiangLi/ggpalettes) for scientific colour
   palettes and scales.
-- [`ggmanhattan`](https://github.com/YaoxiangLi/ggmanhattan) for Manhattan and
-  GWAS Q-Q plots.
 - [`ggwaterfall`](https://github.com/YaoxiangLi/ggwaterfall) for response and
   cumulative waterfall charts.
-- [`ggscrna`](https://github.com/YaoxiangLi/ggscrna) for single-cell RNA-seq
-  visualizations.
 
 ## Installation
 

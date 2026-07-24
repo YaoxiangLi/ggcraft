@@ -1,3 +1,9 @@
+# ggcraft 0.1.2
+
+- Narrowed the official development registry to `ggpower`, `ggheat`,
+  `ggpalettes`, and `ggwaterfall`.
+- Removed retired experimental projects from the public ecosystem catalogue.
+
 # ggcraft 0.1.1
 
 - Added a stage-aware registry for the stable core and official development
