@@ -35,6 +35,22 @@ jobs:
           name: ${{ matrix.package }}-cran-source
           path: ${{ matrix.package }}_*.tar.gz
           if-no-files-found: error
+
+  check:
+    needs: sources
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {package: ggcraft, ref: 0a191e6d943749828383bebf3a8735855a4aacfc}
+          - {package: ggheat, ref: 8281ba7ab5d600f065a17938c5f347415f293fbb}
+          - {package: ggsp, ref: 3244f35839d29023025fa6a96b4fd3064a38ea7e}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: YaoxiangLi/${{ matrix.package }}
+          ref: ${{ matrix.ref }}
       - uses: r-lib/actions/setup-r@v2
         with:
           r-version: devel
@@ -42,6 +58,9 @@ jobs:
       - uses: r-lib/actions/setup-r-dependencies@v2
         with:
           needs: check
+      - uses: actions/download-artifact@v4
+        with:
+          name: ${{ matrix.package }}-cran-source
       - name: Check the exact upload archive on R-devel
         run: R CMD check --as-cran --no-manual ${{ matrix.package }}_*.tar.gz
       - uses: actions/upload-artifact@v4
