@@ -8,7 +8,7 @@ test_that("ggcraft_packages reports the stable core", {
 test_that("ggcraft_packages reports official development extensions", {
   expect_identical(
     ggcraft_packages(include_self = FALSE, stage = "development"),
-    c("ggpower", "ggheat", "ggpalettes")
+    c("ggpower", "ggheat", "ggpalettes", "ggsp")
   )
   expect_identical(tail(ggcraft_packages(), 1), "ggcraft")
 })

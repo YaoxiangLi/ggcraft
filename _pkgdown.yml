@@ -3,3 +3,23 @@ url: https://yaoxiangli.github.io/ggcraft/
 template:
   bootstrap: 5
   bootswatch: flatly
+
+navbar:
+  structure:
+    left: [reference, articles, news, ecosystem]
+    right: [search, github]
+  components:
+    ecosystem:
+      text: ggcraft family
+      href: https://yaoxiangli.github.io/ggcraft/
+
+reference:
+  - title: Package discovery
+    contents:
+      - ggcraft_packages
+  - title: Session tools
+    contents:
+      - ggcraft_conflicts
+      - ggcraft_logo
+      - ggcraft_conflict_message
+      - invert

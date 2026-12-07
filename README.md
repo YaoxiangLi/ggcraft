@@ -16,17 +16,19 @@ Official development extensions are:
 - [`ggheat`](https://github.com/YaoxiangLi/ggheat) for heatmaps.
 - [`ggpalettes`](https://github.com/YaoxiangLi/ggpalettes) for scientific colour
   palettes and scales.
+- [`ggsp`](https://yaoxiangli.github.io/ggsp/) for spatial plots, including
+  spatial proteomics.
 
 ## Installation
 
-Install the stable CRAN packages and the development version of `ggcraft`:
+Install the package from GitHub.
 
 ```r
-install.packages(c("ggvolcano", "ggpca"))
+# install.packages("pak")
 pak::pak("YaoxiangLi/ggcraft")
 ```
 
-## Usage
+## Quick start
 
 ```r
 library(ggcraft)
