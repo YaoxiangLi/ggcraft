@@ -1,0 +1,51 @@
+name: Build CRAN source tarballs
+on:
+  push:
+    branches: [evidence/cran-source-build]
+
+permissions:
+  contents: read
+
+jobs:
+  sources:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {package: ggcraft, ref: 0a191e6d943749828383bebf3a8735855a4aacfc}
+          - {package: ggheat, ref: 8281ba7ab5d600f065a17938c5f347415f293fbb}
+          - {package: ggsp, ref: 3244f35839d29023025fa6a96b4fd3064a38ea7e}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: YaoxiangLi/${{ matrix.package }}
+          ref: ${{ matrix.ref }}
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: release
+          use-public-rspm: true
+      - uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          needs: check
+      - name: Build the source package
+        run: R CMD build .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.package }}-cran-source
+          path: ${{ matrix.package }}_*.tar.gz
+          if-no-files-found: error
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: devel
+          use-public-rspm: true
+      - uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          needs: check
+      - name: Check the exact upload archive on R-devel
+        run: R CMD check --as-cran --no-manual ${{ matrix.package }}_*.tar.gz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.package }}-cran-check-log
+          path: ${{ matrix.package }}.Rcheck/00check.log
