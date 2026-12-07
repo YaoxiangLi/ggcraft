@@ -17,19 +17,20 @@ Official development extensions are:
 - [`ggheat`](https://github.com/YaoxiangLi/ggheat) for heatmaps.
 - [`ggpalettes`](https://github.com/YaoxiangLi/ggpalettes) for
   scientific colour palettes and scales.
+- [`ggsp`](https://yaoxiangli.github.io/ggsp/) for spatial plots,
+  including spatial proteomics.
 
 ## Installation
 
-Install the stable CRAN packages and the development version of
-`ggcraft`:
+Install the package from GitHub.
 
 ``` r
 
-install.packages(c("ggvolcano", "ggpca"))
+# install.packages("pak")
 pak::pak("YaoxiangLi/ggcraft")
 ```
 
-## Usage
+## Quick start
 
 ``` r
 
@@ -54,14 +55,19 @@ automatically.
 
 # Package index
 
-## All functions
+## Package discovery
+
+- [`ggcraft_packages()`](https://yaoxiangli.github.io/ggcraft/reference/ggcraft_packages.md)
+  : List all packages in ggCraft
+
+## Session tools
 
 - [`ggcraft_conflicts()`](https://yaoxiangli.github.io/ggcraft/reference/ggcraft_conflicts.md)
   : Conflicts between ggCraft and other packages
 - [`ggcraft_logo()`](https://yaoxiangli.github.io/ggcraft/reference/ggcraft_logo.md)
   : ggCraft logo, using ASCII or Unicode characters
-- [`ggcraft_packages()`](https://yaoxiangli.github.io/ggcraft/reference/ggcraft_packages.md)
-  : List all packages in ggCraft
+- [`ggcraft_conflict_message()`](https://yaoxiangli.github.io/ggcraft/reference/ggcraft_conflict_message.md)
+  : Format conflicts involving 'ggcraft' packages
 - [`invert()`](https://yaoxiangli.github.io/ggcraft/reference/invert.md)
   : Invert a list
 

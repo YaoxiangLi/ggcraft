@@ -28,5 +28,5 @@ A character vector of package names.
 ``` r
 ggcraft_packages()
 #> [1] "ggvolcano"  "ggpca"      "ggpower"    "ggheat"     "ggpalettes"
-#> [6] "ggcraft"   
+#> [6] "ggsp"       "ggcraft"   
 ```
